@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+:root {
+  --pp-green: #0e935b;
+  --pp-dark: #1a1a2e;
+  --pp-grey: #666666;
+  --pp-orange: #f5a623;
+  --pp-bg: #f7f5ee;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  color: #333;
+}
